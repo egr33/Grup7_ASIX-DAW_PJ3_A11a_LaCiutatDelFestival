@@ -151,6 +151,17 @@ nav li a.activo {
     }
 }
 
+footer {
+    background-color: #6a1b9a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
 /* Móvil */
 @media (max-width: 600px) {
     .hero h1 {
