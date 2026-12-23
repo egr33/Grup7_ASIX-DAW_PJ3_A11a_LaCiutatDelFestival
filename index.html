@@ -4,33 +4,77 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cronos City Guide</title>
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estils_globals.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estils_globals.css">
 </head>
 <body>
 <header>
-<nav>
-<a href="index.html" class="logo">Cronos City Guide</a>
-<ul>
-<li><a href="index.html" class="activo">Inicio</a></li>
-<li><a href="monuments.html">Monumentos</a></li>
-<li><a href="restaurants.html">Restaurantes</a></li>
-<li><a href="hotels.html">Hoteles</a></li>
-<li><a href="mapa_transport.html">Mapa y transporte</a></li>
-</ul>
-</nav>
+    <nav>
+        <a href="index.html" class="logo">Cronos City Guide</a>
+        <ul>
+            <li><a href="index.html" class="activo">Inicio</a></li>
+            <li><a href="monuments.html">Monumentos</a></li>
+            <li><a href="restaurants.html">Restaurantes</a></li>
+            <li><a href="hotels.html">Hoteles</a></li>
+            <li><a href="mapa_transport.html">Mapa y transporte</a></li>
+        </ul>
+    </nav>
 </header>
 
 <main>
     <section class="hero">
         <h1>Bienvenidos a la ciudad Cronos</h1>
-        <p>Qué visitar en nuestra ciudad durante su estancia:</p>
+        <p>Qué visitar en nuestra ciudad durante tu estancia:</p>
         <a href="#secciones" class="btn">Explorar la ciudad</a>
+    </section>
+
+    <section id="secciones" class="contenedor">
+        <h2 class="titulo-seccion">Secciones de la guía</h2>
+        <div class="grid-cards">
+            <article class="card">
+                <a href="monuments.html"><img src="img/monument1.jpg" alt="Monumentos de Cronos"></a>
+                <div class="card-contenido">
+                    <h3>Monumentos</h3>
+                    <p>Lugares históricos y miradores principales.</p>
+                    <a href="monuments.html" class="btn">Ver monumentos</a>
+                </div>
+            </article>
+            <article class="card">
+                <a href="restaurants.html"><img src="img/restaurant1.jpg" alt="Restaurantes de Cronos"></a>
+                <div class="card-contenido">
+                    <h3>Restaurantes</h3>
+                    <p>Opciones para comer antes o después del festival.</p>
+                    <a href="restaurants.html" class="btn">Ver restaurantes</a>
+                </div>
+            </article>
+            <article class="card">
+                <a href="hotels.html"><img src="img/hotel1.jpg" alt="Hoteles de Cronos"></a>
+                <div class="card-contenido">
+                    <h3>Hoteles</h3>
+                    <p>Alojamientos de distintas categorías y precios.</p>
+                    <a href="hotels.html" class="btn">Ver hoteles</a>
+                </div>
+            </article>
+            <article class="card">
+                <a href="mapa_transport.html"><img src="img/transport.jpg" alt="Mapa y transporte"></a>
+                <div class="card-contenido">
+                    <h3>Mapa y transporte</h3>
+                    <p>Ubicación, líneas de bus, metro y teléfonos.</p>
+                    <a href="mapa_transport.html" class="btn">Ver mapa</a>
+                </div>
+            </article>
+        </div>
+
+        <div class="video">
+            <h2 class="titulo-seccion">Vídeo promocional</h2>
+            <iframe src="https://www.youtube.com/embed/U1FgunuIibU" title="L'Hospitalet de Llobregat" allowfullscreen></iframe>
+
+        </div>
     </section>
 </main>
 <footer>
-    <p>&copy; 2026 Cronos City Guide Grup 7</p>
-</footer>  
+    <p>© 2026 Cronos City Guide Grup 7</p>
+</footer>
 </body>
 </html>
